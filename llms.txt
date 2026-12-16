@@ -1,0 +1,37 @@
+# Balanz Kinesitherapie
+
+> Balanz (BV Balanz) is a physiotherapy, sports rehabilitation, movement coaching, and health/prevention practice in Anzegem (Vichte / Waregem area), Belgium. A team of 7 practitioners—physiotherapists and a movement expert—supports patients, recreational and competitive athletes, and individuals working on preventive health and lifestyle.
+
+## Core Pages & Booking
+- [Homepage & Contact](https://www.balanz.be/balanz.html): Overview of Balanz, team highlights, client testimonials, and contact details (Vichtsesteenweg 65, 8570 Anzegem; tel. +32 495 74 76 28; info@balanz.be).
+- [Online Appointment Booking (Crossuite)](https://book.crossuite.app/f4435ea7-9a4e-4cb1-9a86-d8424b514c64): External scheduling portal for booking appointments.
+- [Team & Background](https://www.balanz.be/about.html): Practice mission and profiles of the 7 team members (Annelies, Hannes, Maxime, Manu, Jordy, Waud, and Camille), including education, specialties, and business details.
+
+## Kinesitherapie & Revalidatie
+- [Kinesitherapie & Revalidatie Overview](https://www.balanz.be/patient.html): Main hub for physiotherapy and rehabilitation services.
+- [Manuele Therapie](https://www.balanz.be/patientdetail.html#manueletherapie): Manual therapy care.
+- [Oefentherapie](https://www.balanz.be/patientdetail.html#oefentherapie): Active exercise therapy.
+- [Rug- & Nekscholing](https://www.balanz.be/patientdetail.html#rugnek): Back and neck school/rehabilitation.
+- [Postoperatieve Begeleiding](https://www.balanz.be/patientdetail.html#postop): Post-operative rehabilitation.
+- [Sportrevalidatie](https://www.balanz.be/patientdetail.html#sportrevalidatie): Sports injury rehabilitation.
+- [Pre- en Postnatale Kinesitherapie](https://www.balanz.be/patientdetail.html#prepostnatale): Prenatal and postnatal physiotherapy.
+- [Dry Needling & Myofasciale Therapie](https://www.balanz.be/patientdetail.html#dryneedling): Dry needling and myofascial treatment.
+- [Ademhalingskinesitherapie](https://www.balanz.be/patientdetail.html#ademhalings): Respiratory physiotherapy.
+- [Evenwichtstherapie & Valpreventie](https://www.balanz.be/patientdetail.html#valpreventie): Balance therapy and fall prevention.
+- [Kinderkinesitherapie](https://www.balanz.be/patientdetail.html#kinderkinesitherapie): Pediatric physiotherapy.
+
+## Sport & Beweging
+- [Sport & Beweging Overview](https://www.balanz.be/sporter.html): Main hub for sports screenings, coaching, and group training.
+- [Basis Screening](https://www.balanz.be/sporterdetail.html#basisscreening): Foundational movement/sports screening.
+- [Sportscreening](https://www.balanz.be/sporterdetail.html#expertscreening): In-depth sports screening.
+- [Sportcoaching](https://www.balanz.be/sporterdetail.html#personalcoaching): Individual sports and performance coaching.
+- [Groepslessen](https://www.balanz.be/sporterdetail.html#groepslessen): Group training sessions.
+
+## Gezondheid & Preventie
+- [Gezondheid & Preventie Overview](https://www.balanz.be/lifestyle.html): Broad health, recovery, and preventive guidance.
+- [Persoonlijk Advies](https://www.balanz.be/lifestyledetail.html#advies): Personal health and lifestyle advice.
+- [Afslankbattle](https://www.balanz.be/lifestyledetail.html#battle): Weight-loss / lifestyle program.
+- [Intermittent Living](https://www.balanz.be/lifestyledetail.html#intermittentliving): Intermittent living approach.
+
+## Optional
+- [Client References](https://www.balanz.be/balanz.html#references): Testimonials from patients and clients.
