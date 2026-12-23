@@ -225,7 +225,9 @@ a:hover > .w3-card-4 > img { transform: scale(1.04); }
 .detail-page section.w3-content { text-align: center; }
 .detail-page section.w3-content p, .detail-page section.w3-content h1,
 .detail-page section.w3-content h5 { margin-left: auto; margin-right: auto; }
-.detail-page section.w3-content ul { list-style-position: inside; padding-left: 0; margin-left: 0; }
+/* paragraphs and lists left-aligned (buttons, titles and images stay centred) */
+.detail-page section.w3-content p:not(.w3-center) { text-align: left; }
+.detail-page section.w3-content ul { text-align: left; max-width: 70ch; margin-left: auto; margin-right: auto; padding-left: 1.5em; }
 .detail-page section.w3-content ul li { margin-bottom: 4px; }
 .detail-page section.w3-content img { margin-left: auto; margin-right: auto; }
 
@@ -271,7 +273,7 @@ div.scroll-container img {
 .w3-leftbar { border-left-width: 4px !important; }
 
 section.w3-content { padding-bottom: 8px; }
-.w3-content p, .w3-container p { max-width: 70ch; }
+.w3-content p, .w3-container p { max-width: 70ch; margin-left: auto; margin-right: auto; }
 .w3-center p { margin-left: auto; margin-right: auto; }
 
 /* ---------- Contact + map ---------- */
