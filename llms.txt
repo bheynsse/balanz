@@ -22,16 +22,15 @@
 
 ## Sport & Beweging
 - [Sport & Beweging Overview](https://www.balanz.be/sporter.html): Main hub for sports screenings, coaching, and group training.
-- [Basis Screening](https://www.balanz.be/sporterdetail.html#basisscreening): Foundational movement/sports screening.
 - [Sportscreening](https://www.balanz.be/sporterdetail.html#expertscreening): In-depth sports screening.
 - [Sportcoaching](https://www.balanz.be/sporterdetail.html#personalcoaching): Individual sports and performance coaching.
 - [Groepslessen](https://www.balanz.be/sporterdetail.html#groepslessen): Group training sessions.
 
 ## Gezondheid & Preventie
 - [Gezondheid & Preventie Overview](https://www.balanz.be/lifestyle.html): Broad health, recovery, and preventive guidance.
-- [Persoonlijk Advies](https://www.balanz.be/lifestyledetail.html#advies): Personal health and lifestyle advice.
-- [Afslankbattle](https://www.balanz.be/lifestyledetail.html#battle): Weight-loss / lifestyle program.
+- [Leefstijladvies - kPNI](https://www.balanz.be/lifestyledetail.html#advies): Lifestyle advice based on kPNI.
 - [Intermittent Living](https://www.balanz.be/lifestyledetail.html#intermittentliving): Intermittent living approach.
 
 ## Optional
+- [Sitemap](https://www.balanz.be/sitemap.xml): XML sitemap listing all pages of the site.
 - [Client References](https://www.balanz.be/balanz.html#references): Testimonials from patients and clients.

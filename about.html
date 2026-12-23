@@ -16,8 +16,12 @@
   <link rel="stylesheet" href="https://www.w3schools.com/w3css/4/w3.css">
   <!-- Use Font Awesome icons -->
   <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/4.7.0/css/font-awesome.min.css">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Poppins:wght@500;600;700&display=swap">
   <!-- Import custom css -->
   <link rel="stylesheet" href="mystyle.css">
+  <script src="includes.js" defer></script>
   <!-- Change the favicon -->
   <link rel="icon" href="logo.png" type="image/png">
 </head>
@@ -25,9 +29,7 @@
 <body>
 
   <!-- Import header -->
-  <!-- Always use flattened txt file without newline chars. https://www.uvm.edu/~bnelson/computer/javascript/pageheadersandfooters.html -->
-  <!--  Terminal: tr -d '\n' < header.txt > headerflat.txt -->
-  <script language="javascript" type="text/javascript" src="headerflat.js"></script>
+  <site-header></site-header>
 
   <!-- Hideable header with info message if applicable -->
   <!--
@@ -115,7 +117,7 @@
           <li>Sportgerelateerde blessures</li>
           <li>Revalidatie na operatie</li>
           <li>Zwangerschapsbegeleiding</li>
-          <li>Leefstijlgeneeskunde: voeding, beweging, slaap, stressmanagement, ...</li>
+          <li>kPNI en leefstijlgeneeskunde</li>
           <li>Begeleiding na chronische ziekte, kanker, gastric bypass, diabetes type 2, burn-out</li>
           <li>Informatie en opleiding geven rond preventie en gezondheid</li>
           <li>
@@ -130,9 +132,9 @@
           <li>
             <h5><strong>Collega's omschrijven mij zo</strong></h5>
           </li>
-          <li>Ambitieus</li>
-          <li>Gemotiveerd</li>
-          <li>Doenderik</li>
+          <li>Ondernemend</li>
+          <li>Authentiek</li>
+          <li>Gepassioneerd</li>
           <li>
             <h5><strong>Extra</strong></h5>
           </li>
@@ -170,7 +172,7 @@
           <li>Redcord training (2014)</li>
           <li>Spartanova Expert (2014)</li>
           <li>Inspiratoire spiertraining voor atleten en ernstig zieken (2018)</li>
-          <li>Kracht- en coördinatietraining Frans Bosch (2018)</li>
+          <li>Kracht- en coördinatietraining (Frans Bosch, 2018, Velocity Based Training, 2026)</li>
           <li>Anatomy Trains Tom Meyers (Incitus, 2019)</li>
           <li>Dry needling (2021-2022)</li>
           <li>
@@ -226,11 +228,9 @@
           <li>Master kinesitherapie (UGent, 2012-2016)</li>
           <li>Manuele therapie (UGent, 2016-2017)</li>
           <li>Dry needling (Gent, 2018)</li>
-          <li>Periodisering en trainingsschema&apos;s (ICZO, 2018)</li>
-          <li>Remotion Training - Myofasciale ketens mobiliteit (IPVK, 2018)</li>
+         <li>Remotion Training - Myofasciale ketens mobiliteit (IPVK, 2018)</li>
           <li>VVPM approach (Bespoke Clinical Neurology, 2019)</li>
-          <li>Labo interpretaties (ICZO, 2019)</li>
-          <li>
+         <li>
             <h5><strong>Professionele interessegebieden</strong></h5>
           </li>
           <li>Orthopedische revalidatie</li>
@@ -244,11 +244,10 @@
           <li>
             <h5><strong>Hobby's</strong></h5>
           </li>
-          <li>Sporten: lopen, muurklimmen, tennis</li>
+          <li>Sporten: lopen</li>
           <li>Olie-/acrylverf, aluminium-/klei-/houtsculpturen, hedendaagse kunst</li>
           <li>Boardgames</li>
-          <li>Koken</li>
-          <li>Film- en muziekfanaticus</li>
+         <li>Film- en muziekfanaticus</li>
           <li>
             <h5><strong>Collega's omschrijven mij zo</strong></h5>
           </li>
@@ -259,7 +258,7 @@
             <h5><strong>Extra</strong></h5>
           </li>
           <li>Ondernemingsnummer: 0656.771.459</li>
-          <li>Juridische vorm: eenmanszaak</li>
+          <li>Juridische vorm: vennootschap BV Dooms-Deschryvere</li>
           <li>Conventie: gedeconventioneerd</li>
           <li>Lid van Axxon</li>
         </ul>
@@ -491,6 +490,6 @@
   </script>
 
   <!-- Import footer -->
-  <script language="javascript" type="text/javascript" src="footerflat.js"></script>
+  <site-footer></site-footer>
 
 </body>

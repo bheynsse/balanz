@@ -16,8 +16,12 @@
   <link rel="stylesheet" href="https://www.w3schools.com/w3css/4/w3.css">
   <!-- Use Font Awesome icons -->
   <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/4.7.0/css/font-awesome.min.css">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Poppins:wght@500;600;700&display=swap">
   <!-- Import custom css -->
   <link rel="stylesheet" href="mystyle.css">
+  <script src="includes.js" defer></script>
   <!-- Change the favicon -->
   <link rel="icon" href="logo.png" type="image/png">
 </head>
@@ -25,9 +29,7 @@
 <body>
 
   <!-- Import header -->
-  <!-- Always use flattened txt file without newline chars. https://www.uvm.edu/~bnelson/computer/javascript/pageheadersandfooters.html -->
-  <!--  Terminal: tr -d '\n' < header.txt > headerflat.txt -->
-  <script language="javascript" type="text/javascript" src="headerflat.js"></script>
+  <site-header></site-header>
 
   <br>
 
@@ -53,6 +55,7 @@
         <li>Stijfheid na gipsverband</li>
         <li>Tenniselleboog, frozen shoulder, ...</li>
         <li>Blokkering van een gewricht</li>
+        <li>Kaakproblematiek</li>
       </ul>
     </div>
     <!-- Wrap the id in an anchor class with offset to avoid hiding under top navbar -->
@@ -340,7 +343,7 @@
   </script>
 
   <!-- Import footer -->
-  <script language="javascript" type="text/javascript" src="footerflat.js"></script>
+  <site-footer></site-footer>
 
 </body>
 

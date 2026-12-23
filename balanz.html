@@ -17,8 +17,12 @@
   <!-- Use Font Awesome icons -->
   <!-- https://fontawesome.com/v4/examples/ -->
   <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/4.7.0/css/font-awesome.min.css">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Poppins:wght@500;600;700&display=swap">
   <!-- Import custom css -->
   <link rel="stylesheet" href="mystyle.css">
+  <script src="includes.js" defer></script>
   <!-- Change the favicon -->
   <link rel="icon" href="logo.png" type="image/png">
 </head>
@@ -26,23 +30,13 @@
 <body>
 
   <!-- Import header -->
-  <!-- Always use flattened txt file without newline chars. https://www.uvm.edu/~bnelson/computer/javascript/pageheadersandfooters.html -->
-  <!--  Terminal: tr -d '\n' < header.js > headerflat.js -->
-  <script language="javascript" type="text/javascript" src="headerflat.js"></script>
+  <site-header></site-header>
 
   <!-- Hideable header with info message if applicable -->
-  <!-- <div class="alert w3-lime w3-round-large">
-  <span class="closebtn" onclick="this.parentElement.style.display='none';">&times;</span>
-  <div style="max-width: 500px;margin: 0 auto;">
-    <p>Schrijf je nu in voor onze nieuwe afslank&shy;battle!</p>
-    <a href="sporterdetail.html#afslankbattle" class="w3-button w3-dark-gray w3-round-xxlarge"
-      style="float:left;">Meer weten</a><a href="#contact" class="w3-button w3-dark-gray w3-round-xxlarge"
-      style="float:right;">Inschrijven</a>
-  </div>
-</div> -->
+  <!-- Example (currently unused): <div class="alert w3-lime w3-round-large"> with a closebtn span and a short message -->
 
   <!-- Hero image -->
-  <section class="w3-display-container w3-content" style="max-width:1500px;width:100%;height:100vh;margin:auto;">
+  <section class="hero w3-display-container w3-content" style="max-width:1500px;width:100%;height:100vh;margin:auto;">
     <img src="images/hero-team.jpg" alt="Balanz" style="object-fit:cover;width:100%;height:100%;object-position:center 10%;">
     <!-- Logo & appointment button -->
     <!-- Transparent logo -->
@@ -237,141 +231,77 @@
   <section class="w3-container w3-content">
     <h2 class="w3-center w3-text-dark-gray"><strong>ONS TEAM</strong></h2>
 
-    <!-- 3 column row -->
-    <div class="w3-row-padding">
-
-      <!-- Person 1 -->
-      <div class="w3-half">
-        <a href="about.html#annelies" style="text-decoration:none;">
-          <!-- Define card type and set card width -->
-          <div class="w3-card-4 w3-hover-opacity" style="max-width:300px;margin:8px auto;">
-            <!-- Set image width inside card -->
-            <img src="images/team-annelies.jpg" alt="Image not found: Annelies" style="width:100%;max-width:300px;">
-            <!-- Use another container for proper text layout -->
-            <div class="w3-container w3-left-align">
-              <h4><b>Annelies</b></h4>
-              <h5 class="w3-opacity-min">Zaak&shy;voerder en kinesist</h5>
-              <p>KU Leuven, 2008</p>
-            </div>
+    <div class="team-grid">
+      <a class="team-card" href="about.html#annelies">
+        <div class="w3-card-4">
+          <img src="images/team-annelies.jpg" alt="Annelies" loading="lazy">
+          <div class="w3-container w3-left-align">
+            <h4><b>Annelies</b></h4>
+            <h5>Zaak&shy;voerder en kinesist</h5>
+            <p>KU Leuven, 2008</p>
           </div>
-        </a>
-      </div>
-
-      <!-- Person 2 -->
-      <div class="w3-half">
-        <a href="about.html#hannes" style="text-decoration:none;">
-          <!-- Define card type and set card width -->
-          <div class="w3-card-4 w3-hover-opacity" style="max-width:300px;margin:8px auto;">
-            <!-- Set image width inside card -->
-            <img src="images/team-hannes.jpg" alt="Image not found: Hannes" style="width:100%;max-width:300px;">
-            <!-- Use another container for proper text layout -->
-            <div class="w3-container w3-left-align">
-              <h4><b>Hannes</b></h4>
-              <h5 class="w3-opacity-min">Kinesist</h5>
-              <p>UGent, 2014</p>
-            </div>
+        </div>
+      </a>
+      <a class="team-card" href="about.html#hannes">
+        <div class="w3-card-4">
+          <img src="images/team-hannes.jpg" alt="Hannes" loading="lazy">
+          <div class="w3-container w3-left-align">
+            <h4><b>Hannes</b></h4>
+            <h5>Kinesist</h5>
+            <p>UGent, 2014</p>
           </div>
-        </a>
-      </div>
-
-    </div>
-
-    <!-- 2nd row -->
-    <div class="w3-row-padding">
-
-      <!-- Person 3 -->
-      <div class="w3-third">
-        <a href="about.html#maxime" style="text-decoration:none;">
-          <!-- Define card type and set card width -->
-          <div class="w3-card-4 w3-hover-opacity" style="max-width:300px;margin:8px auto;">
-            <!-- Set image width inside card -->
-            <img src="images/team-maxime.jpg" alt="Image not found: Maxime" style="width:100%;max-width:300px;">
-            <!-- Use another container for proper text layout -->
-            <div class="w3-container w3-left-align">
-              <h4><b>Maxime</b></h4>
-              <h5 class="w3-opacity-min">Kinesist</h5>
-              <p>UGent, 2016</p>
-            </div>
+        </div>
+      </a>
+      <a class="team-card" href="about.html#maxime">
+        <div class="w3-card-4">
+          <img src="images/team-maxime.jpg" alt="Maxime" loading="lazy">
+          <div class="w3-container w3-left-align">
+            <h4><b>Maxime</b></h4>
+            <h5>Kinesist</h5>
+            <p>UGent, 2016</p>
           </div>
-        </a>
-      </div>
-
-
-      <!-- Person 4 -->
-      <div class="w3-third">
-        <a href="about.html#manu" style="text-decoration:none;">
-          <!-- Define card type and set card width -->
-          <div class="w3-card-4 w3-hover-opacity" style="max-width:300px;margin:8px auto;">
-            <!-- Set image width inside card -->
-            <img src="images/team-manu.jpg" alt="Image not found: Manu" style="width:100%;max-width:300px;">
-            <!-- Use another container for proper text layout -->
-            <div class="w3-container w3-left-align">
-              <h4><b>Manu</b></h4>
-              <h5 class="w3-opacity-min">Kinesist</h5>
-              <p>KU Leuven, 2016</p>
-            </div>
+        </div>
+      </a>
+      <a class="team-card" href="about.html#manu">
+        <div class="w3-card-4">
+          <img src="images/team-manu.jpg" alt="Manu" loading="lazy">
+          <div class="w3-container w3-left-align">
+            <h4><b>Manu</b></h4>
+            <h5>Kinesist</h5>
+            <p>KU Leuven, 2016</p>
           </div>
-        </a>
-      </div>
-
-
-
-      <!-- Person 5 -->
-      <div class="w3-third">
-        <a href="about.html#jordy" style="text-decoration:none;">
-          <!-- Define card type and set card width -->
-          <div class="w3-card-4 w3-hover-opacity" style="max-width:300px;margin:8px auto;">
-            <!-- Set image width inside card -->
-            <img src="images/team-jordy.jpg" alt="Image not found: Jordy" style="width:100%;max-width:300px;">
-            <!-- Use another container for proper text layout -->
-            <div class="w3-container w3-left-align">
-              <h4><b>Jordy</b></h4>
-              <h5 class="w3-opacity-min">Bewegings&shy;deskundige</h5>
-              <p>Howest, 2017</p>
-            </div>
+        </div>
+      </a>
+      <a class="team-card" href="about.html#jordy">
+        <div class="w3-card-4">
+          <img src="images/team-jordy.jpg" alt="Jordy" loading="lazy">
+          <div class="w3-container w3-left-align">
+            <h4><b>Jordy</b></h4>
+            <h5>Bewegings&shy;deskundige</h5>
+            <p>Howest, 2017</p>
           </div>
-        </a>
-        
-      </div>
-
-    </div>
-    <!-- 3rd row -->
-    <div class="w3-row-padding">
-
-      <!-- Person 6 -->
-      <div class="w3-half">
-        <a href="about.html#waud" style="text-decoration:none;">
-          <!-- Define card type and set card width -->
-          <div class="w3-card-4 w3-hover-opacity" style="max-width:300px;margin:8px auto;">
-            <!-- Set image width inside card -->
-            <img src="images/team-waud.jpg" alt="Image not found: Waud" style="width:100%;max-width:300px;">
-            <!-- Use another container for proper text layout -->
-            <div class="w3-container w3-left-align">
-              <h4><b>Waud</b></h4>
-              <h5 class="w3-opacity-min">Kinesist</h5>
-              <p>UGent, 2023</p>
-            </div>
+        </div>
+      </a>
+      <a class="team-card" href="about.html#waud">
+        <div class="w3-card-4">
+          <img src="images/team-waud.jpg" alt="Waud" loading="lazy">
+          <div class="w3-container w3-left-align">
+            <h4><b>Waud</b></h4>
+            <h5>Kinesist</h5>
+            <p>UGent, 2023</p>
           </div>
-        </a>
-      </div>
-
-      <!-- Person 7 -->
-      <div class="w3-half">
-        <a href="about.html#camille" style="text-decoration:none;">
-          <!-- Define card type and set card width -->
-          <div class="w3-card-4 w3-hover-opacity" style="max-width:300px;margin:8px auto;">
-            <!-- Set image width inside card -->
-            <img src="images/team-camille.jpg" alt="Image not found: Camille" style="width:100%;max-width:300px;">
-            <!-- Use another container for proper text layout -->
-            <div class="w3-container w3-left-align">
-              <h4><b>Camille</b></h4>
-              <h5 class="w3-opacity-min">Kinesist</h5>
-              <p>UGent, 2024</p>
-            </div>
+        </div>
+      </a>
+      <a class="team-card" href="about.html#camille">
+        <div class="w3-card-4">
+          <img src="images/team-camille.jpg" alt="Camille" loading="lazy">
+          <div class="w3-container w3-left-align">
+            <h4><b>Camille</b></h4>
+            <h5>Kinesist</h5>
+            <p>UGent, 2024</p>
           </div>
-        </a>
-      </div>
-
+        </div>
+      </a>
     </div>
     <br>
   </section>
@@ -414,10 +344,17 @@
         </div>
         <!-- Right (bottom) column -->
         <div class="w3-half" style="margin:8px auto;">
-          <div id="googleMap" class="w3-greyscale-min" style="max-width:360px;height:360px;margin:auto;">
-            <script async defer
-              src="https://maps.googleapis.com/maps/api/js?key=AIzaSyBwB-FmLmnS5rUFMesY_ndxOxaVsOtA_E4&callback=initMap">
-              </script>
+          <!-- OpenStreetMap map as a bundled static image (no third-party request, no API key). Click opens the interactive map. -->
+          <div class="map-wrap">
+            <a href="https://www.openstreetmap.org/?mlat=50.847095&amp;mlon=3.452851#map=16/50.847095/3.452851"
+              target="_blank" rel="noopener" title="Open de kaart op OpenStreetMap">
+              <img src="images/map-balanz.jpg" alt="Kaart: Balanz, Vichtsesteenweg 65, Anzegem" width="560" height="560"
+                loading="lazy"></a>
+            <p class="map-link">
+              <a class="w3-button w3-round-xxlarge w3-black"
+                href="https://www.google.be/maps/dir//Balanz,+Vichtsesteenweg+65,+8570+Anzegem/@50.8465354,3.4544965,17z/"
+                target="_blank" rel="noopener"><i class="fa fa-location-arrow"></i>&nbsp; Navigeer</a>
+            </p>
           </div>
         </div>
       </div>
@@ -434,7 +371,7 @@
   </button>
 
   <!-- Import footer -->
-  <script language="javascript" type="text/javascript" src="footerflat.js"></script>
+  <site-footer></site-footer>
 
   <!-- Pop-up window -->
   <div id="popup" class="w3-modal">

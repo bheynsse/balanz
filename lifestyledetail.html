@@ -16,8 +16,12 @@
   <link rel="stylesheet" href="https://www.w3schools.com/w3css/4/w3.css">
   <!-- Use Font Awesome icons -->
   <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/4.7.0/css/font-awesome.min.css">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Poppins:wght@500;600;700&display=swap">
   <!-- Import custom css -->
   <link rel="stylesheet" href="mystyle.css">
+  <script src="includes.js" defer></script>
   <!-- Change the favicon -->
   <link rel="icon" href="logo.png" type="image/png">
 </head>
@@ -25,9 +29,7 @@
 <body>
 
   <!-- Import header -->
-  <!-- Always use flattened txt file without newline chars. https://www.uvm.edu/~bnelson/computer/javascript/pageheadersandfooters.html -->
-  <!--  Terminal: tr -d '\n' < header.txt > headerflat.txt -->
-  <script language="javascript" type="text/javascript" src="headerflat.js"></script>
+  <site-header></site-header>
 
   <br>
 
@@ -40,7 +42,7 @@
     <!-- Wrap the id in an anchor class with offset to avoid hiding under top navbar -->
     <a class="anchor" id="advies"></a>
     <div>
-      <h1 class="w3-text-lime">Persoonlijk advies</h1>
+      <h1 class="w3-text-lime">Leefstijladvies - kPNI</h1>
       <p><strong>Voeding:</strong>Vaak eten we om onze honger te stillen en omdat we iets lekker vinden. Maar wat moeten
         we eten om ons lichaam te voeden, om kapotte structuren terug op te bouwen en zaken te herstellen? Hoe krijgen
         we meer energie en minder blessures?</p>
@@ -81,39 +83,6 @@
       </p>
     </div>
     <!-- Wrap the id in an anchor class with offset to avoid hiding under top navbar -->
-    <a class="anchor" id="battle"></a>
-    <div>
-      <h1 class="w3-text-lime">Afslankbattle / gezondheidsbattle</h1>
-      <p>Je wil afslanken met als hoger doel een betere gezondheid? Je wil fitter door het leven gaan? Je wil meer
-        energie maar je weet niet hoe? Dan is deze afslankbattle iets voor jou. In een 12-weken programma delen we
-        kennis en inzicht rond een gezonde levensstijl waarbij afvallen een logisch gevolg is.</p>
-      <p>Wat mag je verwachten:
-      <ul>
-        <li>7 workshops rond voeding, beweging, energie en stress</li>
-        <li>2x per week 1 uur bewegen en sporten onder begeleiding van een sportcoach</li>
-        <li>Wekelijkse opdrachten om van gezondheid een gewoonte te maken</li>
-        <li>Tips en advies rond een gezonde levensstijl</li>
-        <li>Een besloten community waar recepten worden uitgewisseld, inspiratie wordt gedeeld,
-          motivatie wordt versterkt en samen bewegen/sporten wordt gefaciliteerd</li>
-        <li>3 meetmomenten waar zowel subjectieve als objectieve parameters worden opgevolgd</li>
-      </ul>
-      </p>
-      <p>Wanneer:
-      <ul>
-        <li>Januari tot april (einde rond Pasen)</li>
-        <li>September tot december (einde rond Kerst)</li>
-      </ul>
-      </p>
-      <!-- Request appointment button -->
-      <p class="w3-center">
-        <a class="w3-button w3-round-xxlarge w3-lime booking"
-          href="https://book.crossuite.app/f4435ea7-9a4e-4cb1-9a86-d8424b514c64"
-          target="_blank">
-          <i class="fa fa-calendar fa-lg"></i>&nbsp; &nbsp; Maak een afspraak bij Annelies</a>
-      </p>
-    </div>
-
-    <!-- Wrap the id in an anchor class with offset to avoid hiding under top navbar -->
     <a class="anchor" id="intermittentliving"></a>
     <div>
       <h1 class="w3-text-lime">Intermittent living</h1>
@@ -152,7 +121,7 @@
   </script>
 
   <!-- Import footer -->
-  <script language="javascript" type="text/javascript" src="footerflat.js"></script>
+  <site-footer></site-footer>
 
 </body>
 

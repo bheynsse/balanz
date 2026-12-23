@@ -16,8 +16,12 @@
   <link rel="stylesheet" href="https://www.w3schools.com/w3css/4/w3.css">
   <!-- Use Font Awesome icons -->
   <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/4.7.0/css/font-awesome.min.css">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Poppins:wght@500;600;700&display=swap">
   <!-- Import custom css -->
   <link rel="stylesheet" href="mystyle.css">
+  <script src="includes.js" defer></script>
   <!-- Change the favicon -->
   <link rel="icon" href="logo.png" type="image/png">
 </head>
@@ -25,9 +29,7 @@
 <body>
 
   <!-- Import header -->
-  <!-- Always use flattened txt file without newline chars. https://www.uvm.edu/~bnelson/computer/javascript/pageheadersandfooters.html -->
-  <!--  Terminal: tr -d '\n' < header.txt > headerflat.txt -->
-  <script language="javascript" type="text/javascript" src="headerflat.js"></script>
+  <site-header></site-header>
 
   <br>
 
@@ -37,24 +39,6 @@
       <img src="images/sport-beweging.jpg" alt="Balanz" style="width:100%;max-width:450px">
     </div>
     <h1 class="w3-text-dark-gray w3-center"><strong>Sport &amp; Beweging</strong></h1>
-    <!-- Wrap the id in an anchor class with offset to avoid hiding under top navbar -->
-    <a class="anchor" id="basisscreening"></a>
-    <div>
-      <h1 class="w3-text-lime">Basis Screening</h1>
-      <p>Je bent een <b>beginnende sporter</b> en wilt op een veilige manier opbouwen? Je bent op zoek naar de juiste
-        sport
-        voor jou? Je wil vermageren maar weet niet hoe?</p>
-      <p>Deze screening is voor de beginnende sporter die op een veilige manier wenst op te bouwen. Als niet-sporter is
-        het soms moeilijk om te weten waar je moet beginnen. Is lopen of fietsen een goeie sport voor mij jou? Of kan ik
-        je ook wandelen? Zijn er andere sporten die mij jou misschien beter zouden liggen? En hoe pak ik je dat aan
-        zodat ik je niet onmiddellijk een blessure oploopt? Wij helpen je graag verder om samen met jou te kijken hoe je
-        lichaam functioneert, waar je lenigheid, kracht of controle tekort komt om de sport te kunnen doen die je zou
-        willen
-        doen. Aan de hand van een uitgebreid onderzoek krijgen we een duidelijk beeld over je functioneren en kunnen we
-        tips geven over hoe je verder moet. Als je dat wenst, kun je je daar ook in laten begeleiden. Indien nodig
-        werken we met andere hulpverleners samen en kunnen we je doorverwijzen om nog meer op je hulpvraag in te spelen.
-      </p>
-    </div>
     <!-- Wrap the id in an anchor class with offset to avoid hiding under top navbar -->
     <a class="anchor" id="expertscreening"></a>
     <div>
@@ -125,7 +109,7 @@
   </script>
 
   <!-- Import footer -->
-  <script language="javascript" type="text/javascript" src="footerflat.js"></script>
+  <site-footer></site-footer>
 
 </body>
 
