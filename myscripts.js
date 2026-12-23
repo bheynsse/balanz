@@ -76,3 +76,38 @@ function autoAdvanceSlides(){
   slideIndex++;
   setTimeout(autoAdvanceSlides, 3000);
 }
+
+// Photo gallery: scroll one "page" left (-1) or right (1)
+function scrollGallery(direction) {
+  var c = document.querySelector(".scroll-container");
+  if (c) {
+    c.scrollBy({ left: direction * c.clientWidth * 0.8, behavior: "smooth" });
+  }
+}
+
+// Interactive OpenStreetMap (Leaflet, leafletjs.com)
+function initMap() {
+  var el = document.getElementById("map");
+  if (!el || !window.L) { return; }  // keep the fallback link if Leaflet is unavailable
+  el.innerHTML = "";
+
+  var myCenter = [50.847095, 3.452851];
+  var map = L.map(el, {
+    center: myCenter,
+    zoom: 15,
+    scrollWheelZoom: false,        // don't hijack page scrolling
+    dragging: !L.Browser.mobile    // one-finger swipe keeps scrolling the page on phones
+  });
+
+  L.tileLayer("https://tile.openstreetmap.org/{z}/{x}/{y}.png", {
+    maxZoom: 19,
+    attribution: '&copy; <a href="https://www.openstreetmap.org/copyright" target="_blank" rel="noopener">OpenStreetMap</a> contributors'
+  }).addTo(map);
+
+  L.marker(myCenter, { title: "Balanz" }).addTo(map)
+    .bindPopup('<strong>Balanz</strong><br>Vichtsesteenweg 65<br>8570 Anzegem<br>' +
+      '<a href="https://www.google.be/maps/dir//Balanz,+Vichtsesteenweg+65,+8570+Anzegem/@50.8465354,3.4544965,17z/"' +
+      ' target="_blank" rel="noopener">Navigeer</a>');
+}
+
+window.addEventListener("load", initMap);

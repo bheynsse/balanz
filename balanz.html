@@ -20,6 +20,11 @@
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Poppins:wght@500;600;700&display=swap">
+  <!-- Leaflet (interactive OpenStreetMap), pinned version with integrity hashes -->
+  <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css"
+    integrity="sha256-p4NxAoJBhIIN+hmNHrzRCf9tD/miZyoHS5obTRR9BMY=" crossorigin="">
+  <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"
+    integrity="sha256-20nQCchB9co0qIjJZRGuk2/Z9VM+kNiyxNV1lvTlZBo=" crossorigin="" defer></script>
   <!-- Import custom css -->
   <link rel="stylesheet" href="mystyle.css">
   <script src="includes.js" defer></script>
@@ -211,6 +216,11 @@
   <!-- Scrollable image gallery -->
   <!-- Thank you https://www.w3schools.com/howto/howto_css_image_gallery_scroll.asp -->
   <section>
+    <div class="gallery">
+    <button type="button" class="gallery-btn gallery-prev" onclick="scrollGallery(-1)" aria-label="Vorige foto's">
+      <i class="fa fa-angle-left"></i></button>
+    <button type="button" class="gallery-btn gallery-next" onclick="scrollGallery(1)" aria-label="Volgende foto's">
+      <i class="fa fa-angle-right"></i></button>
     <div class="scroll-container">
       <img src="images/Balanz_6P9A0897.jpeg" alt="Balanz" height="400px;">
       <img src="images/Balanz_6P9A0801.jpeg" alt="Balanz" height="400px;">
@@ -222,6 +232,7 @@
       <img src="images/Balanz_6P9A0880.jpeg" alt="Balanz" height="400px;">
       <img src="images/Balanz_6P9A0942.jpeg" alt="Balanz" height="400px;">
       <img src="images/Balanz_6P9A0780.jpeg" alt="Balanz" height="400px;">
+    </div>
     </div>
   </section>
 
@@ -344,12 +355,12 @@
         </div>
         <!-- Right (bottom) column -->
         <div class="w3-half" style="margin:8px auto;">
-          <!-- OpenStreetMap map as a bundled static image (no third-party request, no API key). Click opens the interactive map. -->
+          <!-- Interactive OpenStreetMap map via Leaflet (initMap in myscripts.js). Link inside is the no-JS fallback. -->
           <div class="map-wrap">
-            <a href="https://www.openstreetmap.org/?mlat=50.847095&amp;mlon=3.452851#map=16/50.847095/3.452851"
-              target="_blank" rel="noopener" title="Open de kaart op OpenStreetMap">
-              <img src="images/map-balanz.jpg" alt="Kaart: Balanz, Vichtsesteenweg 65, Anzegem" width="560" height="560"
-                loading="lazy"></a>
+            <div id="map" role="region" aria-label="Kaart: Balanz, Vichtsesteenweg 65, Anzegem">
+              <a href="https://www.openstreetmap.org/?mlat=50.847095&amp;mlon=3.452851#map=16/50.847095/3.452851"
+                target="_blank" rel="noopener">Bekijk de kaart op OpenStreetMap</a>
+            </div>
             <p class="map-link">
               <a class="w3-button w3-round-xxlarge w3-black"
                 href="https://www.google.be/maps/dir//Balanz,+Vichtsesteenweg+65,+8570+Anzegem/@50.8465354,3.4544965,17z/"
